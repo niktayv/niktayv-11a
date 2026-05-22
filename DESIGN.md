@@ -1,320 +1,168 @@
 ---
-version: alpha
-name: Niktayv Editorial Contrast
-description: >
-  A restrained personal-site design system that pairs a cinematic, full-bleed
-  hero with quiet editorial pages, system sans typography, slate neutrals, and
-  teal-indigo interaction accents.
+name: Niktayv Editorial Vivid
 colors:
-  primary: "#0F766E"
-  on-primary: "#FFFFFF"
-  primary-strong: "#134E4A"
-  secondary: "#374151"
-  secondary-muted: "#4B5563"
-  tertiary: "#4338CA"
-  neutral: "#FFFFFF"
-  neutral-muted: "#F3F4F6"
-  border: "#D1D5DB"
-  border-strong: "#A5B4FC"
-  background: "#FFFFFF"
-  surface: "#FFFFFF"
-  surface-subtle: "#F9FAFB"
-  surface-tinted: "#E0E7FF"
-  on-surface: "#374151"
-  on-surface-muted: "#6B7280"
-  footer: "#111827"
-  on-footer: "#F3F4F6"
-  hero-overlay: "#000000"
-  inverse: "#111827"
-  on-inverse: "#FFFFFF"
+  surface: '#f5faf8'
+  surface-dim: '#d6dbd9'
+  surface-bright: '#f5faf8'
+  surface-container-lowest: '#ffffff'
+  surface-container-low: '#f0f5f2'
+  surface-container: '#eaefed'
+  surface-container-high: '#e4e9e7'
+  surface-container-highest: '#dee4e1'
+  on-surface: '#171d1c'
+  on-surface-variant: '#3d4947'
+  inverse-surface: '#2c3130'
+  inverse-on-surface: '#edf2f0'
+  outline: '#6d7a77'
+  outline-variant: '#bcc9c6'
+  surface-tint: '#006a61'
+  primary: '#00685f'
+  on-primary: '#ffffff'
+  primary-container: '#008378'
+  on-primary-container: '#f4fffc'
+  inverse-primary: '#6bd8cb'
+  secondary: '#545f73'
+  on-secondary: '#ffffff'
+  secondary-container: '#d5e0f8'
+  on-secondary-container: '#586377'
+  tertiary: '#924628'
+  on-tertiary: '#ffffff'
+  tertiary-container: '#b05e3d'
+  on-tertiary-container: '#fffbff'
+  error: '#ba1a1a'
+  on-error: '#ffffff'
+  error-container: '#ffdad6'
+  on-error-container: '#93000a'
+  primary-fixed: '#89f5e7'
+  primary-fixed-dim: '#6bd8cb'
+  on-primary-fixed: '#00201d'
+  on-primary-fixed-variant: '#005049'
+  secondary-fixed: '#d8e3fb'
+  secondary-fixed-dim: '#bcc7de'
+  on-secondary-fixed: '#111c2d'
+  on-secondary-fixed-variant: '#3c475a'
+  tertiary-fixed: '#ffdbce'
+  tertiary-fixed-dim: '#ffb59a'
+  on-tertiary-fixed: '#370e00'
+  on-tertiary-fixed-variant: '#773215'
+  background: '#f5faf8'
+  on-background: '#171d1c'
+  surface-variant: '#dee4e1'
 typography:
+  display-2xl:
+    fontFamily: Inter
+    fontSize: 96px
+    fontWeight: '800'
+    lineHeight: '1.0'
+    letterSpacing: -0.04em
   display-xl:
-    fontFamily: 'ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji"'
-    fontSize: 3.75rem
-    fontWeight: 600
-    lineHeight: 1.05
-    letterSpacing: -0.02em
-  display-lg:
-    fontFamily: 'ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji"'
-    fontSize: 3rem
-    fontWeight: 600
-    lineHeight: 1.1
-    letterSpacing: -0.02em
-  headline-xl:
-    fontFamily: 'ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji"'
-    fontSize: 2.25rem
-    fontWeight: 600
-    lineHeight: 1.2
+    fontFamily: Inter
+    fontSize: 72px
+    fontWeight: '800'
+    lineHeight: '1.1'
+    letterSpacing: -0.03em
+  display-xl-mobile:
+    fontFamily: Inter
+    fontSize: 48px
+    fontWeight: '800'
+    lineHeight: '1.1'
     letterSpacing: -0.02em
   headline-lg:
-    fontFamily: 'ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji"'
-    fontSize: 1.875rem
-    fontWeight: 800
-    lineHeight: 1.2
+    fontFamily: Inter
+    fontSize: 48px
+    fontWeight: '700'
+    lineHeight: '1.2'
     letterSpacing: -0.02em
-  headline-md:
-    fontFamily: 'ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji"'
-    fontSize: 1.5rem
-    fontWeight: 600
-    lineHeight: 1.333
+  headline-lg-mobile:
+    fontFamily: Inter
+    fontSize: 32px
+    fontWeight: '700'
+    lineHeight: '1.2'
     letterSpacing: -0.01em
   body-lg:
-    fontFamily: 'ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji"'
-    fontSize: 1.125rem
-    fontWeight: 400
-    lineHeight: 1.667
+    fontFamily: Inter
+    fontSize: 20px
+    fontWeight: '400'
+    lineHeight: '1.6'
+    letterSpacing: '0'
   body-md:
-    fontFamily: 'ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji"'
-    fontSize: 1rem
-    fontWeight: 400
-    lineHeight: 1.5
-  label-md:
-    fontFamily: 'ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji"'
-    fontSize: 0.875rem
-    fontWeight: 500
-    lineHeight: 1.25
-  button-md:
-    fontFamily: 'ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji"'
-    fontSize: 1rem
-    fontWeight: 500
-    lineHeight: 1.5
-  code-sm:
-    fontFamily: 'ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace'
-    fontSize: 0.875rem
-    fontWeight: 400
-    lineHeight: 1.25
+    fontFamily: Inter
+    fontSize: 16px
+    fontWeight: '400'
+    lineHeight: '1.6'
+    letterSpacing: '0'
+  label-caps:
+    fontFamily: Inter
+    fontSize: 12px
+    fontWeight: '700'
+    lineHeight: '1.0'
+    letterSpacing: 0.1em
 rounded:
-  sm: 0.375rem
-  md: 0.5rem
-  lg: 0.75rem
+  sm: 0.125rem
+  DEFAULT: 0.25rem
+  md: 0.375rem
+  lg: 0.5rem
+  xl: 0.75rem
   full: 9999px
 spacing:
-  xs: 4px
-  sm: 8px
-  md: 16px
-  lg: 24px
-  xl: 32px
-  "2xl": 48px
-  "3xl": 64px
-  hero-offset: 48px
-  section-y: 48px
-  page-gutter: 32px
-  page-gutter-md: 64px
-  page-gutter-lg: 128px
-  card-gap: 32px
-elevation:
-  flat:
-    shadow: none
-  subtle:
-    shadow: "0 1px 3px rgba(0, 0, 0, 0.10), 0 1px 2px rgba(0, 0, 0, 0.10)"
-  raised:
-    shadow: "0 10px 15px rgba(0, 0, 0, 0.10), 0 4px 6px rgba(0, 0, 0, 0.10)"
-shadows:
-  subtle: "0 1px 3px rgba(0, 0, 0, 0.10), 0 1px 2px rgba(0, 0, 0, 0.10)"
-  raised: "0 10px 15px rgba(0, 0, 0, 0.10), 0 4px 6px rgba(0, 0, 0, 0.10)"
-  hero-text: "0 1px 2px rgba(0, 0, 0, 0.25)"
-motion:
-  quick:
-    duration: 150ms
-    easing: "cubic-bezier(0.4, 0, 0.2, 1)"
-  standard:
-    duration: 150ms
-    easing: "cubic-bezier(0.4, 0, 0.2, 1)"
-opacity:
-  hero-image-mobile: 0.5
-  hero-image-desktop: 0.75
-components:
-  page-shell:
-    backgroundColor: "{colors.background}"
-    textColor: "{colors.on-surface}"
-  nav-bar:
-    backgroundColor: "{colors.neutral}"
-    textColor: "{colors.secondary}"
-  nav-link:
-    textColor: "{colors.secondary}"
-    typography: "{typography.label-md}"
-    rounded: "{rounded.sm}"
-    padding: "8px 12px"
-  nav-link-active:
-    backgroundColor: "{colors.neutral-muted}"
-    textColor: "{colors.secondary}"
-    rounded: "{rounded.sm}"
-    padding: "8px 12px"
-  button-primary:
-    backgroundColor: "{colors.primary}"
-    textColor: "{colors.on-primary}"
-    typography: "{typography.button-md}"
-    rounded: "{rounded.md}"
-    padding: "16px 24px"
-  button-primary-hover:
-    backgroundColor: "{colors.primary-strong}"
-    textColor: "{colors.on-primary}"
-  hero-panel:
-    backgroundColor: "{colors.hero-overlay}"
-    textColor: "{colors.on-inverse}"
-    padding: "{spacing.hero-offset}"
-  input-field:
-    backgroundColor: "{colors.surface}"
-    textColor: "{colors.secondary-muted}"
-    typography: "{typography.body-lg}"
-    rounded: "{rounded.sm}"
-    padding: "12px 16px"
-    height: 52px
-  sidebar-panel:
-    backgroundColor: "{colors.surface-subtle}"
-    textColor: "{colors.on-surface-muted}"
-    padding: "{spacing.xl}"
-  article-card:
-    backgroundColor: "{colors.surface}"
-    textColor: "{colors.on-surface}"
-    rounded: "{rounded.md}"
-    padding: "{spacing.xl}"
-  notice-panel:
-    backgroundColor: "{colors.surface-tinted}"
-    textColor: "{colors.secondary-muted}"
-    rounded: "{rounded.md}"
-    padding: "{spacing.lg}"
-  editorial-link:
-    backgroundColor: "{colors.neutral}"
-    textColor: "{colors.tertiary}"
-    typography: "{typography.body-md}"
-  rule-subtle:
-    backgroundColor: "{colors.border}"
-    height: 1px
-  rule-strong:
-    backgroundColor: "{colors.border-strong}"
-    height: 1px
-  footer-bar:
-    backgroundColor: "{colors.footer}"
-    textColor: "{colors.on-footer}"
-    padding: "{spacing.xl}"
-  footer-icon:
-    backgroundColor: "{colors.inverse}"
-    textColor: "{colors.on-inverse}"
-    rounded: "{rounded.full}"
+  container-max: 1280px
+  gutter-desktop: 48px
+  gutter-mobile: 24px
+  section-padding: 120px
+  section-padding-mobile: 64px
 ---
 
-## Overview
+## Brand & Style
 
-This design system has a deliberate split personality.
+This design system is a high-performance evolution of editorial aesthetics, optimized for a personal brand that demands authority and clarity. It blends the structural rigor of modernist Swiss design with a "Vivid Contrast" approach—utilizing deep blacks and saturated teals to create a visual rhythm that feels both cinematic and professional.
 
-The landing experience is cinematic and atmospheric: a full-bleed photographic hero, strongly darkened with an overlay, carries large white type and a compact teal call to action. The interior experience is the opposite: bright, quiet, and editorial. White surfaces, soft gray text, simple dividers, and broad negative space make the site feel like a personal notebook or essay archive rather than a dense application.
-
-The emotional effect should be calm, self-possessed, and slightly contemplative. Nothing should feel flashy or ornamental. The site earns contrast in a few specific places only: the hero image, the dark footer, teal action buttons, and indigo editorial links.
+The style is **Minimalist-Impactful**. It leverages aggressive whitespace and massive typography to guide the reader's eye, punctuated by moments of intense color. The emotional response is one of confidence and precision; it positions the individual as an expert curator and creator through a "Digital Broadsheet" experience.
 
 ## Colors
 
-The palette is mostly neutral and depends on contrast, not saturation.
+The palette is built on extreme tonal ranges to ensure maximum legibility and visual punch.
 
-- **Primary (#0F766E):** Reserved for the main call to action and other rare, high-intent interactions.
-- **Secondary (#374151):** The core ink color for headings, navigation, and high-confidence body text.
-- **Tertiary (#4338CA):** Used sparingly for editorial links and informational callouts.
-- **Neutrals (#FFFFFF, #F9FAFB, #F3F4F6):** The dominant surfaces. These keep the content pages airy and unobtrusive.
-- **Footer / Inverse (#111827):** A dense charcoal used only where the design intentionally flips to a dark mode treatment.
-
-The rendered UI confirms that the system is not built around colorful UI chrome. Accent color only appears when something needs emphasis. Most of the time the page should feel white, slate, and spacious.
+- **Primary Teal (#0D9488):** Used as the brand's heartbeat. It should be applied to primary actions, key highlights, and active states.
+- **Secondary Slate (#1E293B):** Provides the "editorial" weight. Used for headers, sub-headings, and structural elements where high contrast is required.
+- **Accent Indigo (#4F46E5):** A specialized "utility" color reserved strictly for inline links and interactive text cues.
+- **Neutrals:** The background is a stark, crisp white (#FFFFFF), while surfaces for cards or asides use a soft gray (#F8FAFC) to provide subtle depth without breaking the clean aesthetic.
+- **Footer (#0F172A):** A heavy, dark anchor that signals the end of the content journey.
 
 ## Typography
 
-Typography is entirely system-sans and intentionally unbranded. That is part of the identity.
+This design system relies on a single, high-performance sans-serif (Inter) to maintain a systematic and utilitarian feel. The hierarchy is driven by dramatic scale shifts rather than font variations.
 
-- **Display text:** Large, semibold, and tightly tracked. It creates authority through scale rather than through a bespoke typeface.
-- **Headlines:** Slate-colored and weighty, but never decorative.
-- **Body copy:** Comfortable, neutral, and slightly generous in line height.
-- **Labels and navigation:** Small, medium-weight, and understated. They should feel crisp rather than loud.
-- **Code snippets:** Monospace chips appear inline as quiet technical annotations inside otherwise editorial prose.
+- **Display Type:** Massive, bold weights with tight letter-spacing are used for "Hero" statements. These should often bleed across the layout.
+- **Editorial Body:** Generous line heights (1.6) ensure long-form readability. Use the `body-lg` for intros and `body-md` for standard prose.
+- **Labels:** Small, uppercase labels with increased letter-spacing serve as metadata markers or category tags, providing a structured "data" look.
 
-This system should never lean on expressive fonts, dramatic italics, or mixed typographic voices. Its personality comes from restraint and spacing.
+## Layout & Spacing
 
-## Layout
+The layout philosophy follows a **Fixed-Grid Editorial** model. On desktop, content is contained within a 1280px max-width, but "Hero" images and background surfaces are encouraged to bleed to the edges of the viewport to create a cinematic effect.
 
-The layout is wide-gutter and desktop-airy even when the content itself is simple.
-
-- Use a 4px-derived spacing scale, but favor 16px, 24px, 32px, and 48px intervals in real composition.
-- Page gutters expand aggressively across breakpoints: roughly 32px on small screens, 64px on medium screens, and 128px on large screens.
-- Standard content pages should feel left-aligned, readable, and open rather than centered into a narrow column by default.
-- Multi-column layouts should preserve strong breathing room. The contact page demonstrates this with a pale informational sidebar and a larger white form column.
-- The homepage hero is full viewport height and should be allowed to dominate the first screen.
-
-Large empty regions are intentional. Do not “fill” them just because space is available.
+- **Spacious Gutters:** 48px gutters on desktop create a premium, "breathable" feel.
+- **Section Rhythm:** Vertical rhythm is aggressive; use `section-padding` (120px) to separate different content themes, forcing the user to focus on one idea at a time.
+- **Editorial Columns:** Long-form text should ideally occupy a 6-column or 8-column center-aligned span (approx 700-800px) to maintain optimal line length for readability.
 
 ## Elevation & Depth
 
-Depth is used lightly on interior pages and heavily in the hero treatment.
+This design system rejects traditional shadows in favor of **Tonal Layering** and **High-Contrast Outlines**.
 
-- The hero achieves depth through photography plus dark overlay, not through card stacks.
-- Navigation, inputs, and cards use soft Tailwind-style shadows that read as practical lift, not premium gloss.
-- Most surfaces remain flat white or pale gray; shadow is used to separate form fields and card containers, not to dramatize the interface.
-- The footer creates a hard tonal base at the bottom of the page instead of relying on elevation.
-
-If adding new surfaces, prefer tonal contrast first and shadow second.
+- **Surfaces:** Use #F8FAFC to differentiate secondary content blocks from the main #FFFFFF background.
+- **Borders:** Instead of shadows, use 1px solid borders in the neutral-gray range or the primary teal to define interactive zones.
+- **The "Punch-Out":** When an element requires focus (like a modal or a primary CTA), use a solid black or dark slate background to "punch out" from the white canvas, creating immediate depth through contrast rather than lighting.
 
 ## Shapes
 
-Corners are softly modern, not round for playfulness and not sharp for austerity.
+The design uses a **Soft (0.25rem)** roundedness level. This subtle rounding prevents the interface from feeling "sharp" or "hostile" (like pure Brutalism) while maintaining the architectural structure of the layout.
 
-- Inputs and active navigation treatments use a small radius.
-- Primary buttons and content cards use a medium radius.
-- Pills and tags can use a full radius, but they should remain rare accents rather than a dominant motif.
-
-The overall geometry should stay rectangular and calm.
+Larger containers (like cards or hero images) should stay consistent with the `rounded-lg` (0.5rem) token to maintain a modern, app-like polish without becoming playful or bubbly.
 
 ## Components
 
-### Hero
-
-The homepage hero is the signature component. It must combine:
-
-- A large photographic background.
-- A substantial dark overlay.
-- White display text aligned left.
-- A single teal action button that feels modest relative to the image and headline.
-
-The button should not overpower the hero. The image and text are the primary event.
-
-### Navigation
-
-The navigation bar is quiet and editorial:
-
-- White background.
-- Slate wordmark.
-- Small slate links with a soft active fill.
-- Minimal shadow to lift it from the page.
-
-It should feel like framing, not branding.
-
-### Forms
-
-Forms are utility surfaces, not marketing objects:
-
-- White inputs with light gray borders and subtle shadow.
-- Generous horizontal padding.
-- Muted placeholder text.
-- A single strong teal submit button.
-
-Keep form fields simple and rectangular. Avoid decorative outlines, gradients, or oversized labels.
-
-### Notices
-
-Informational notices use a pale indigo tint and darker indigo links. They should read as helpful annotations rather than warnings.
-
-### Footer
-
-The footer is the strongest non-hero contrast block in the system:
-
-- Solid charcoal background.
-- White or near-white text and icons.
-- Simple horizontal arrangement with no extra ornament.
-
-It should feel grounded and conclusive.
-
-## Do's and Don'ts
-
-- Do preserve the tension between the moody hero and the quiet interior pages.
-- Do keep accent colors scarce and intentional.
-- Do favor whitespace over extra separators or decoration.
-- Do let typography and photography carry the tone.
-- Don't introduce bright multi-color UI accents outside purposeful link or CTA use.
-- Don't swap in expressive brand fonts; the system-sans neutrality is part of the look.
-- Don't make cards, forms, or navigation feel glossy, glassy, or overly elevated.
-- Don't crowd layouts to “use up” available space.
+- **Buttons:** Primary buttons should be solid Teal (#0D9488) with white text, no shadows, and 4px rounded corners. Use a 10px horizontal padding scale for an elongated, premium look.
+- **Cards:** Background #F8FAFC with a 1px border (#E2E8F0). No shadows. Card titles should use the `headline-md` equivalent.
+- **Links:** Inline links must be Indigo (#4F46E5) with a subtle 1px underline that disappears on hover.
+- **Input Fields:** Crisp white backgrounds with a 1px Slate (#1E293B) border that thickens to 2px Teal (#0D9488) on focus.
+- **Chips/Tags:** Use the `label-caps` style inside a light teal tint or soft gray background for metadata like "Year" or "Category."
+- **Editorial Pull-Quotes:** Large-scale Teal text, left-aligned with a thick vertical bar on the left, used to break up long-form articles.
