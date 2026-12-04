@@ -1,0 +1,12 @@
+{
+	"mcpServers": {
+		"lean-ctx": {
+			"type": "stdio",
+			"command": "lean-ctx",
+			"args": [],
+			"tools": [
+				"*"
+			]
+		}
+	}
+}
