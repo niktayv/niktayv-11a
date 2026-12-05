@@ -2,6 +2,8 @@
 project
 _project
 
+# maoOS stuff
+.DS_Store
 
 # Logs
 logs
