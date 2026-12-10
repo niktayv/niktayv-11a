@@ -40,6 +40,19 @@ Create a production build:
 npm run build
 ```
 
+## Blog listing
+
+Set `postListStyle` in `src/_data/structure.js` to choose the blog listing component:
+
+- `postslist`: text links with title, date/author, and excerpt.
+- `postslistblocks`: blocks with title, date/author, tags, and excerpt.
+- `postslistthumbs`: blocks with thumbnails, title, date/author, tags, and excerpt.
+- `postslistcards`: cards with thumbnails, title, date/author, and excerpt.
+
+The components are in `src/_includes/components/`. Modify one or duplicate it to create a custom style, then set `postListStyle` to its filename without the `.njk` extension. `tagListStyle` can be configured separately in the same file.
+
+Pagination is configured in the frontmatter of `src/blog.njk`. Set `pagination.size` to the number of posts per page (currently 12). Pagination controls appear only when the post count exceeds that size. Set their alignment with `g_alignPagination` in `src/_data/structure.js`.
+
 ## Deployment
 
 Cloudflare Workers is the deployment target.
